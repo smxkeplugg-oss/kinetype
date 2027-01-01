@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clip - Kinetype</title>
+  <meta name="description" content="Play a shared Kinetype clip, download the .webm video or the PNG poster, or open its settings in the studio.">
+  <meta name="theme-color" content="#0b0b10">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFE14D'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='40' font-weight='900' text-anchor='middle' fill='%230B0B10'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/studio.css">
+</head>
+<body data-page="clip">
+  <a class="skip" href="#clipMain">Skip to clip</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/index.html" aria-label="Kinetype home"><span class="brand-mark" aria-hidden="true">K</span>KINETYPE</a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="/library.html" data-nav="library">Library</a>
+        <a class="nav-link cta" href="/studio.html" data-nav="studio">Studio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap clip-layout">
+      <div class="preview-frame">
+        <div class="stage" aria-label="Clip preview, vertical 9 by 16">
+          <canvas id="clipCanvas" width="720" height="1280" role="img" aria-label="Shared Kinetype clip"></canvas>
+        </div>
+      </div>
+
+      <div class="clip-side" id="clipMain" hidden>
+        <div class="chips">
+          <span class="chip hot" id="clipStyle">Style</span>
+        </div>
+        <h1 class="clip-title" id="clipTitle">Clip</h1>
+        <p class="meta-row" id="clipDetails"></p>
+        <p class="seed-row" id="clipSeed"></p>
+        <p class="status" id="clipStatus" role="status" aria-live="polite">Loading the clip…</p>
+        <div class="clip-actions">
+          <button type="button" class="btn btn-accent" id="clipWebm">Download .webm</button>
+          <button type="button" class="btn" id="clipPoster">Download poster PNG</button>
+          <a class="btn btn-primary" id="clipPlayLink" href="/studio.html">Open these settings in the studio</a>
+          <a class="btn btn-ghost" href="/library.html">Back to the library</a>
+        </div>
+        <p class="field-hint">The clip is drawn again in your browser from its seed, then recorded to a .webm file. Keep this tab open while it records.</p>
+      </div>
+
+      <div class="error-box" id="clipError" hidden>
+        <p>This clip was not found in the library. It may have been removed, or the registry could not be reached.</p>
+        <a class="btn btn-primary" href="/studio.html">Make a clip in the studio</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>Kinetype is a free tool. No signup. Clips render in your browser.</p>
+      <p><a href="/index.html">Home</a> · <a href="/library.html">Library</a></p>
+    </div>
+  </footer>
+
+  <script src="/js/engine-core.js"></script>
+  <script src="/js/engine-styles.js"></script>
+  <script src="/js/engine-frames.js"></script>
+  <script src="/js/engine-record.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/clip.js"></script>
+</body>
+</html>
