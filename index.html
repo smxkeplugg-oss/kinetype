@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kinetype - type one line, get a moving caption clip</title>
+  <meta name="description" content="Kinetype is a free tool. Type a short hook line, pick a motion style, and get a looping 9:16 kinetic-typography clip. No signup. Renders in your browser.">
+  <meta name="theme-color" content="#0b0b10">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFE14D'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='40' font-weight='900' text-anchor='middle' fill='%230B0B10'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/index.html" aria-label="Kinetype home"><span class="brand-mark" aria-hidden="true">K</span>KINETYPE</a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="/library.html" data-nav="library">Library</a>
+        <a class="nav-link cta" href="/studio.html" data-nav="studio" data-cta="studio">Studio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Free · No signup · Vertical 9:16</p>
+          <h1>Type one line.<br>Get a <span class="mark">moving</span> clip.</h1>
+          <p class="lead">Kinetype turns a short hook line into a looping kinetic-typography clip. Pick a style, press render, download the video. It all happens in your browser.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="/studio.html">Open the studio</a>
+            <a class="btn" href="/library.html">Browse the library</a>
+          </div>
+          <p class="hero-note">One idea on screen at a time. Big bold type. The full line stays in the caption bar on every frame.</p>
+        </div>
+        <div class="hero-art">
+          <div class="stage" aria-label="Example clip: 3 fixes for muddy 808s, hard cut style">
+            <canvas id="exampleCanvas" width="720" height="1280" role="img" aria-label="Animated example: 3 fixes for muddy 808s"></canvas>
+          </div>
+          <span class="art-tag">Live example · Hard cut</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="kicker">How it works</p>
+        <h2 id="how-title">Three steps. About as long as one loop.</h2>
+        <ol class="steps">
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Type a hook line</h3>
+            <p>One short line, up to 60 characters. Like: 3 fixes for muddy 808s.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Pick a style</h3>
+            <p>Choose one of six motion styles, an accent color, a speed, a font weight and a background.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Render and download</h3>
+            <p>Press Render clip. Save the .webm video and a PNG poster frame. Share the link if you want.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="styles-title">
+      <div class="wrap">
+        <p class="kicker">Six motion styles</p>
+        <h2 id="styles-title">Pick the beat that fits the line.</h2>
+        <ul class="style-list">
+          <li class="style-item"><b>Hard cut</b><span>One word at a time. Snap. Next.</span></li>
+          <li class="style-item"><b>Bounce</b><span>Words drop in and land hard.</span></li>
+          <li class="style-item"><b>Slide</b><span>Words swing in from both sides.</span></li>
+          <li class="style-item"><b>Typewriter</b><span>The line types itself out.</span></li>
+          <li class="style-item"><b>Zoom punch</b><span>Every word punches the frame.</span></li>
+          <li class="style-item"><b>Kinetic grid</b><span>Words hop across a tile grid.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="get-title">
+      <div class="wrap">
+        <p class="kicker">What you get</p>
+        <h2 id="get-title">A clip you can post, saved in your downloads.</h2>
+        <ul class="check-list">
+          <li>A vertical 9:16 <b>.webm</b> video, 4 to 8 seconds, loops cleanly.</li>
+          <li>A <b>PNG poster frame</b> for the cover image.</li>
+          <li>A <b>share link</b> that plays the clip from its seed and lets anyone download it.</li>
+          <li>An entry in the <b>public library</b>, with a seed and a content hash for every clip.</li>
+          <li>The registry <b>never stores the same seed twice</b>. New variation always makes a fresh clip.</li>
+          <li>Typing, preview and downloading run <b>fully in your browser</b>. No backend is needed for them.</li>
+        </ul>
+        <div class="counters" id="homeCounters" hidden>
+          <div class="counter"><b id="statClips">0</b><span>clips in the library</span></div>
+          <div class="counter"><b id="statViews">0</b><span>clip views</span></div>
+          <div class="counter"><b id="statDownloads">0</b><span>downloads</span></div>
+        </div>
+        <p class="counter-note">Counters come live from the Kinetype registry.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="big-cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title">Got a line in your head?</h2>
+          <p>Open the studio on your phone. No account, no install.</p>
+        </div>
+        <a class="btn" href="/studio.html">Make a clip</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>Kinetype is a free tool. No signup. Clips render in your browser.</p>
+      <p><a href="/studio.html">Studio</a> · <a href="/library.html">Library</a></p>
+    </div>
+  </footer>
+
+  <script src="/js/engine-core.js"></script>
+  <script src="/js/engine-styles.js"></script>
+  <script src="/js/engine-frames.js"></script>
+  <script src="/js/engine-record.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/landing.js"></script>
+</body>
+</html>
