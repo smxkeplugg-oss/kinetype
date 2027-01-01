@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Library - Kinetype</title>
+  <meta name="description" content="Browse recent clips made with Kinetype. Open any clip to play it, download it, or open its settings in the studio.">
+  <meta name="theme-color" content="#0b0b10">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFE14D'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='40' font-weight='900' text-anchor='middle' fill='%230B0B10'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body data-page="library">
+  <a class="skip" href="#grid">Skip to clips</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/index.html" aria-label="Kinetype home"><span class="brand-mark" aria-hidden="true">K</span>KINETYPE</a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="/library.html" data-nav="library">Library</a>
+        <a class="nav-link cta" href="/studio.html" data-nav="studio">Studio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap page-head">
+      <p class="kicker">Public library</p>
+      <h1>Recent clips.</h1>
+      <p class="lead">Every clip here has a seed and a content hash in the registry. Open one to play it, download the file, or use its settings in the studio.</p>
+      <p class="lib-stats" id="libStats" hidden></p>
+    </div>
+
+    <div class="wrap">
+      <div class="filters" id="libFilters" role="group" aria-label="Filter by style"></div>
+
+      <div class="error-box" id="libError" hidden>
+        <p>The library could not load right now. The studio still works on its own.</p>
+        <button type="button" class="btn" id="libRetry">Try again</button>
+      </div>
+
+      <div class="clip-grid" id="grid" aria-live="polite" aria-busy="true"></div>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>Kinetype is a free tool. No signup. Clips render in your browser.</p>
+      <p><a href="/index.html">Home</a> · <a href="/studio.html">Studio</a></p>
+    </div>
+  </footer>
+
+  <script src="/js/engine-core.js"></script>
+  <script src="/js/engine-styles.js"></script>
+  <script src="/js/engine-frames.js"></script>
+  <script src="/js/engine-record.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/library.js"></script>
+</body>
+</html>
